@@ -1,0 +1,11 @@
+node_modules/
+package-lock.json
+# the single-page build for embedding
+/index.html
+# working files: test scripts, their output, screenshots, backups
+/t*.js
+/o*.txt
+/*.png
+/*.json
+!/package.json
+/src.bak*/
