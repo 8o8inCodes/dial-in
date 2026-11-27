@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "build": "node build.js",
-    "serve": "python3 -m http.server 8080 --directory docs"
+    "serve": "python3 -m http.server 8080 --directory docs",
+    "deploy": "node build.js && git subtree push --prefix docs origin gh-pages"
   }
 }

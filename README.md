@@ -46,10 +46,16 @@ There are no dependencies to install. Node is only used to stitch the source fil
 node build.js
 ```
 
-That writes the site to `docs/`, which is what GitHub Pages serves. To try it locally, serve that folder over HTTP (a service worker does not run from a `file://` page):
+That writes the site to `docs/`. To try it locally, serve that folder over HTTP (a service worker does not run from a `file://` page):
 
 ```
 python3 -m http.server 8080 --directory docs
+```
+
+The live site is the `gh-pages` branch, which holds the contents of `docs/` and nothing else. After committing a new build, publish it with:
+
+```
+git subtree push --prefix docs origin gh-pages
 ```
 
 ## Layout
